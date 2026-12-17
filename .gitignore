@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+ekey_cache.json
+ekey_cache.json.*.tmp
+*.part
